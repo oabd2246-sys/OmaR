@@ -1,0 +1,6 @@
+{
+  "name": "قاعة Good Health للرشاقة والتدريب النسائي",
+  "description": "قاعة Good Health (GH) للتدريب والرشاقة النسائية — كورسات رياضية متجددة كل 10 أيام، كورسات غذائية، وتقييم دوري للفحوصات بإشراف كابتن Good Health على الرقم 07740939884.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
